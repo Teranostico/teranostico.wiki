@@ -18,7 +18,7 @@ One aspect of personalized medicine is aiming at identifying specific targets fo
 Keywords: Systems biology, translational oncology, personalized medicine, Galaxy, MEAN stack, Angular, network, Shannon entropy.
 
 This matter is under review in Frontiers in Genetics and the full paper will be uploaded here once it is accepted. 
-You can find a 
+You can find a [Provisionally  accepted copy here](https://www.frontiersin.org/articles/10.3389/fgene.2021.624259/abstract) 
 
 # Working prototype
 
