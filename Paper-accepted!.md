@@ -2,7 +2,7 @@
 
 Galaxy and MEAN stack to create a user-friendly workflow for the rational optimization of cancer chemotherapy
 
-([Provisionally accepted](https://www.frontiersin.org/articles/10.3389/fgene.2021.624259/abstract))
+See: https://www.frontiersin.org/articles/10.3389/fgene.2021.624259/full
 
 By: Jorge Guerra Pires1,2*, Gilberto Ferreira da Silva1,2, Thomas Weyssow3, Alessandra Jordano Conforte2,4, Dante Pagnoncelli5, Fabricio Alves Barbosa da Silva4, Nicolas Carels1,2,*
 
